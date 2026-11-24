@@ -1,0 +1,9 @@
+# Top-level workspace gitignore
+pgdata/
+**/pgdata/
+.env
+.env*.local
+*.log
+node_modules/
+.next/
+pgdata
